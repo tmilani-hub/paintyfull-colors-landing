@@ -1,0 +1,166 @@
+* {
+	padding: 0;
+	margin: 0;
+	font-family: "Inter", sans-serif;
+}
+
+body {
+	display: flex;
+	min-height: 100vh;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 25px;
+	width: 100%;
+}
+
+main h1 {
+	color: rgba(54, 158, 255, 1);
+	font-weight: 900;
+	font-size: 38px;
+}
+
+main h2 {
+	color: rgba(62, 62, 62, 1);
+	font-weight: 900;
+	font-size: 24px;
+	text-align: start;
+}
+
+main p {
+	color: rgba(128, 128, 128, 1);
+	font-weight: 400;
+	font-size: 12px;
+}
+
+main img {
+	width: 60%;
+}
+
+.titre {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 25px;
+	padding: 25px;
+}
+
+.go {
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: center;
+	gap: 25px;
+}
+
+.diferentcouleur {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+.uni {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: end;
+	gap: 15px;
+	width: 100%;
+	height: 596.6px;
+}
+
+.uni h2 {
+	color: rgba(30, 30, 30, 1);
+	font-weight: 600;
+	font-size: 22px;
+}
+
+.uni p {
+	color: rgba(83, 83, 83, 1);
+	font-weight: 400;
+	font-size: 12px;
+	margin-bottom: 50px;
+}
+.bloc1 {
+	width: 100%;
+}
+
+.bloc2 {
+	width: 100%;
+}
+
+.Orangesun {
+	background-color: rgba(251, 223, 147, 1);
+}
+.Greenmint {
+	background-color: rgba(211, 251, 147, 1);
+}
+.Purplesober {
+	background-color: rgba(225, 147, 251, 1);
+}
+.Cyandive {
+	background-color: rgba(147, 240, 251, 1);
+}
+.Yellowsand {
+	background-color: rgba(247, 251, 147, 1);
+}
+
+@media screen and (min-width: 834px) {
+	main img {
+		width: 283.7px;
+		height: 177.1px;
+	}
+	.titre {
+		flex-direction: row;
+	}
+	.uni {
+		height: 377px;
+	}
+	.bloc1 {
+		display: flex;
+		width: 100%;
+	}
+	.Orangesun {
+		width: 50%;
+	}
+	.Greenmint {
+		width: 25%;
+	}
+	.Purplesober {
+		width: 25%;
+	}
+	.bloc2 {
+		display: flex;
+		width: 100%;
+	}
+	.Cyandive {
+		width: 50%;
+	}
+	.Yellowsand {
+		width: 50%;
+	}
+}
+@media screen and (min-width: 1440px) {
+	.uni {
+		height: 584px;
+	}
+	.diferentcouleur {
+		flex-direction: row;
+	}
+	.bloc1 {
+		width: 60%;
+	}
+	.bloc2 {
+		width: 40%;
+	}
+	.uni {
+		width: 100%;
+	}
+}
